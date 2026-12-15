@@ -1,4 +1,4 @@
-Zodiac Sign Checker
+# Zodiac Sign Checker
 
 
 A C++ console program that identifies a user's zodiac sign, classical element, and core traits from their birth month and day—built with strict input validation and month-specific calendar bounds so invalid entries never crash or trap the program.
